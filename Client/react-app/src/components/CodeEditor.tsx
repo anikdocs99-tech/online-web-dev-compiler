@@ -6,7 +6,7 @@ import {  loadLanguage } from '@uiw/codemirror-extensions-langs';
 import { useSelector,useDispatch } from 'react-redux';
 import type { Rootstate } from '../redux/store';
 import { updateCodeValue } from '../redux/slices/CompilerSilce';
-
+import { useEffect } from 'react';
 
 function CodeEditor() {
   let langNames = useSelector((state: Rootstate) => state.compilerSlice.currentLanguage)
